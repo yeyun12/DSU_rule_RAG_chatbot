@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+data/faiss.index
+data/page_images/
+data/*.png
+data/*.jpg
+data/*.jpeg
+
+.idea/
+.vscode/
